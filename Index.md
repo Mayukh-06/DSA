@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Arrays & Hashing
+- [4Sum](./LeetCode/Medium/4Sum) - *Medium*
 - [Next Permutation](./LeetCode/Medium/Next%20Permutation) - *Medium*
 - [3Sum](./LeetCode/Medium/3Sum) - *Medium*
 - [Sort Colors](./LeetCode/Medium/Sort%20Colors) - *Medium*
